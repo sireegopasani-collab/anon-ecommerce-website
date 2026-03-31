@@ -1,28 +1,10 @@
-/*-----------------------------------*\
-  #style.css
-\*-----------------------------------*/
-
-/**
- * copyright 2022 @codewithsadee 
- */
-
-
-
-
-
-/*-----------------------------------*\
-  #CUSTOM PROPERTY
-\*-----------------------------------*/
 
 :root {
-
-  /**
-   * colors
-   */
+background-color: skyblue;
 
   --spanish-gray: hsl(0, 0%, 60%);
   --sonic-silver: hsl(0, 0%, 47%);
-  --eerie-black: hsl(0, 0%, 13%);
+  --eerie-black:  skyblue(0, 0%, 13%);
   --salmon-pink: hsl(353, 100%, 78%);
   --sandy-brown: hsl(29, 90%, 65%);
   --bittersweet: hsl(0, 100%, 70%);
@@ -32,10 +14,7 @@
   --white: hsl(0, 100%, 100%);
   --onyx: hsl(0, 0%, 27%);
 
-  /**
-   * typography
-   */
-
+  
   --fs-1: 1.563rem;
   --fs-2: 1.375rem;
   --fs-3: 1.25rem;
@@ -2492,9 +2471,6 @@ footer {
 
 @media (min-width: 1200px) {
 
-  /**
-   * #REUSED STYLE 
-   */
 
   .container { max-width: 1200px; }
 
@@ -2582,9 +2558,11 @@ footer {
 
   footer { padding-top: 50px; }
 
+
   .footer-category {
     margin-bottom: 50px;
     padding-bottom: 35px;
+    
   }
 
   .footer-nav { padding-bottom: 50px; }
